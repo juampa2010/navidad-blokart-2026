@@ -2,7 +2,7 @@
 
 Felicitación navideña animada e interactiva de la **Asociación Madrileña de Blokart (AMB)**.
 
-👉 **Ábrela aquí:** https://juampa2010.github.io/navidad-blokart/
+👉 **Ábrela aquí:** https://juampa2010.github.io/navidad-blokart-2026/
 
 ## Qué vas a ver
 
